@@ -1,0 +1,61 @@
+{
+  "seed": 42,
+  "epochs": 3000,
+  "evaluation": "validation, final epoch",
+  "device": "cpu",
+  "fixed": {
+    "k": 20,
+    "n_folds": 5,
+    "tau_anchor": 0.7,
+    "alpha": 0.8,
+    "tau_support_rel": 0.0,
+    "tau_margin_rel": 0.0,
+    "tau_vol": 0.005,
+    "max_add": 2
+  },
+  "classes": [
+    "ND",
+    "PD",
+    "D1",
+    "D2",
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "numpy": "1.26.4",
+  "torch": "2.15.0+cpu",
+  "inputs": {
+    "data\\全部数据集\\DGA_unreliable_train.csv": "009aa4df71ec2cb5216e514f0ad80c4c7eda92ccdbfd9851158f8c3fc98f8f01",
+    "data\\全部数据集\\DGA_unreliable_val.csv": "b568f10a2bb9aea47d8b88fc2cbbe8a72aac0a5ee15b516b45e833e52527246c",
+    "data\\保留真实标签\\DGA_covered_train.csv": "14eae2a90c39bafdd8ea47e6a9950096f213bd43cb8f6eaecf2fd2c85358b2d9",
+    "data\\保留真实标签\\DGA_covered_val.csv": "9906b3f933bcfb1526248b75ecea3b662df61e1737de01621422c6025e4d9e19"
+  },
+  "sources": {
+    "run_dvclr_search.py": "4262497e38827867118f0df5cd1997a697d9f52b53f28486cb9d33cdd88d605d",
+    "run_dga.py": "8c62725e048231fa7692775a5396b46395c7b498a6d8ab6d55e6edb932cae0b9",
+    "run_paper.py": "1661b30f7bdbf6244a4fbdae5992d5180a5be21456128df0aa43ac3cf5aa0406",
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/classifier_base.py": "b1e46f06741d4a22242b27b7be8bbd21509708173cd4053b737c491ca4556e61",
+    "models/mlp.py": "bad96da9cfe3f40d78ee7bb17bee06c7c835a6fa0beb4a98b965930cd248ffcd",
+    "models/model_util.py": "121f8e5758eedaab063dc660b6092dae2ca59596a219564760b4be756079fed3",
+    "partial_label_learning/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "partial_label_learning/config.py": "da1793f6063bd90588786bcf8ee981fa9f1c323ecb6b981a12d6164e20b0760f",
+    "partial_label_learning/data.py": "03ce9527f76612ff41eb31613fff6eae3273e6c4f44fff9678016966b3ded8bc",
+    "partial_label_learning/methods/__init__.py": "3610584213e51f3afa91137e6664ce13fa5fa9124febaa1f41223a08ccaa3028",
+    "partial_label_learning/methods/cavl_2021.py": "765928ea4e86e62e22ab2ec1667b97ff2f77b0ca75fbc1d62207de11837bcf5d",
+    "partial_label_learning/methods/cel_2025.py": "2853f5325561147ecc40c214fbcf175ec699cb7401a38c53fd69504bc2af11e4",
+    "partial_label_learning/methods/crosel_2024.py": "740f0858c0d46446cc41b9f4bad7d203480d41b48b9874cd3a730f21c9ecc9d2",
+    "partial_label_learning/methods/dvclr_recovery.py": "c7613d729338ce60e1cde44bd7ac024b4b6f5bb5a082fec4ae07b4ccef7c4147",
+    "partial_label_learning/methods/pico_2022.py": "3c3084855f0989d7bb4411e55138d1292626abedf89d3f2e7739449978ad8917",
+    "partial_label_learning/methods/pl_ecoc_2017.py": "087916ad9ab6bc1be7a3043fa6ff29172e1d9c356761ba838b5be9ecd695fb3b",
+    "partial_label_learning/methods/pl_knn_2005.py": "3286e434fdda1f636b44ad20cc668ab5f5a61d60c9f9196adc244655801e8b47",
+    "partial_label_learning/methods/pl_knn_dvclr.py": "1d0f97ee206545fff9e78eed9fbeef2486cff9c32ff04688b7a4966f88d4633f",
+    "partial_label_learning/methods/pop_2023.py": "47a1675dfa58e64d864727ad79c3d73390fb7fc9ec9573ecc30c03f77516a0e9",
+    "partial_label_learning/methods/proden_2020.py": "7a667e2fff0fad98a2d632b493ba95fa1a1e9eb2be7e8f938e67bb3a8ccfc30c",
+    "partial_label_learning/methods/valen_2021.py": "a2325542ce94637bc9f2f3be4a86cb9891a8c212a264e4e9fae50a67dc61c20f",
+    "partial_label_learning/methods/vi_ablation.py": "0a7d4133acecde93ce48c9e78f370a4dffac71ecefe42fbd536caa633d0cf920",
+    "partial_label_learning/methods/vi_pll.py": "74a768ef45f6874d4f750e6bd7aebfe709424aeba80cd39f774b7717f9a8470f",
+    "partial_label_learning/pll_classifier_base.py": "8151d158b925b3418d4446f4845d1a411c3c58408fdd6af721a9fb2b52c80f5d",
+    "partial_label_learning/result.py": "e7f65c8c78b9d2426c4521fa778c812adc37891e0cbb356dbf6de9f5a569f14c"
+  }
+}
